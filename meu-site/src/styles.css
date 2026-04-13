@@ -1,0 +1,117 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #0f172a; /* fundo escuro */
+  color: #e2e8f0; /* texto claro */
+}
+
+nav a {
+  color: #e2e8f0;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* Container */
+div {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Títulos */
+h1 {
+  color: #38bdf8;
+  border-bottom: 2px solid #1e293b;
+  padding-bottom: 5px;
+}
+
+h2 {
+  color: #e2e8f0;
+  margin-top: 30px;
+}
+
+h3 {
+  color: #94a3b8;
+}
+
+/* Texto */
+p {
+  line-height: 1.6;
+  color: #cbd5f5;
+}
+
+/* Lista */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+/* Cards */
+.card {
+  background: #020617;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  border: 1px solid #1e293b;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #38bdf8;
+}
+
+/* Destaque */
+strong {
+  color: #38bdf8;
+}
+/* Navbar melhorado */
+.navbar {
+  background: #020617;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  border-bottom: 1px solid #1e293b;
+}
+
+/* Logo */
+.logo {
+  color: #38bdf8;
+  margin: 0;
+}
+
+/* Links */
+.links a {
+  color: #e2e8f0;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  color: #38bdf8;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
